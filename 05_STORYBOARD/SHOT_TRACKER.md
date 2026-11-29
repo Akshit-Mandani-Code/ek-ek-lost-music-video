@@ -9,10 +9,10 @@ Status values: Planned, Prompt Ready, Still Review, Approved concept (story plan
 | OPEN-003 | SCENE_000 | 00:04–00:06 | Diary and achievement object establish lost ambitions | Approved concept |
 | OPEN-004 | SCENE_000 | 00:06–00:08 | Protagonist crosses room toward bathroom | Approved concept |
 | OPEN-005 | SCENE_000 | 00:08–00:09.497 | Bathroom mirror reveal before first lyric | Approved concept |
-| INT-001 | SCENE_001 | 00:09.497–00:12.608 | Mirror self-recognition | Approved |
-| INT-003 | SCENE_001 | 00:12.608–00:14.998 | Confusion registers | Approved |
-| INT-004 | SCENE_001 | 00:14.998–00:18.676 | Water splash and exhaustion | Approved |
-| INT-005 | SCENE_001 | 00:18.676–00:22.448 | Controlled faceless reflection without condensation or defocus | Approved |
+| INT-001 | SCENE_001 | 00:09.497–00:12.608 | Mirror self-recognition | Approved concept |
+| INT-002 | SCENE_001 | 00:12.608–00:14.998 | Confusion registers | Approved concept |
+| INT-003 | SCENE_001 | 00:14.998–00:18.676 | Water splash and exhaustion | Approved concept |
+| INT-004 | SCENE_001 | 00:18.676–00:22.448 | Controlled faceless reflection without condensation or defocus | Approved concept |
 | BED-001 | SCENE_002 | 00:22.448–00:29.737 | Abandoned departure: he prepares to leave, notices lost opportunities, puts the bag down and sits | Approved |
 | BED-002 | SCENE_002 | 00:29.737–00:33.491 | Tries to organize diary, papers and laptop but loses focus before the station transition | Approved |
 | STA-001 | SCENE_003 | 00:33.491–00:39.983 | Faceless protagonist remains still while the station crowd moves around him | Approved |
