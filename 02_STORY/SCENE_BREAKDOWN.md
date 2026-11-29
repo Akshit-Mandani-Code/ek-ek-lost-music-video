@@ -30,4 +30,4 @@ A young Indian man, approximately 20–25, feels his identity, ambitions, relati
 
 ## Approved ending progression
 
-The adult protagonist remains faceless from `INT-005` through the mother-lap sequence. His face returns only after the mother’s tear touches him. He then opens his eyes peacefully and the film ends with a quiet pullback and fade at 02:08.000.
+The adult protagonist remains faceless from `INT-004` through the mother-lap sequence. His face returns only after the mother’s tear touches him. He then opens his eyes peacefully and the film ends with a quiet pullback and fade at 02:08.000.
