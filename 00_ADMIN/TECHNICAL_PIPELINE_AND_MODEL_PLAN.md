@@ -122,8 +122,8 @@ The video prompt should describe one primary movement only. Generate 4–8 secon
 
 ## Faceless-state rules
 
-- The normal reflection is used through `INT-004`.
-- The faceless state begins at `INT-005`.
+- The normal reflection is used through `INT-003`.
+- The faceless state begins at `INT-004`.
 - The adult protagonist stays faceless in all later present-day shots.
 - Do not pass a normal-face reference into a faceless-shot video workflow if it may restore the face.
 - Preserve head shape, hood, body, clothing and lighting.
