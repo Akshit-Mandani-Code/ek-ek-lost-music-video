@@ -14,7 +14,7 @@
 - Indian man from Mumbai
 - Same charcoal/washed-black pullover hoodie
 - Hood up in bathroom and station; hood down in mother-lap ending
-- Faceless from `INT-005` until the mother’s tear touches him
+- Faceless from `INT-004` until the mother’s tear touches him
 - Face returns only after tear contact
 
 ## Locked mother continuity
@@ -44,6 +44,6 @@
 
 - Do not let Mumbai signage become accidental unreadable text that contradicts the story.
 - Do not turn Hindu identity into decorative temple imagery unless later approved and story-relevant.
-- Keep the faceless state consistent across all adult present-day shots after `INT-005`.
+- Keep the faceless state consistent across all adult present-day shots after `INT-004`.
 - Keep the office breakup and settled-job departure concise.
 - Do not introduce new props or locations without updating the continuity bible.
