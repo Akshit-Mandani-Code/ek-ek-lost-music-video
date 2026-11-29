@@ -5,9 +5,9 @@ No keyframes have been generated. This document defines the approval workflow.
 ## Generation order
 
 1. Generate `OPEN-001` through `OPEN-005` as a visual continuity test.
-2. Generate `INT-001` through `INT-004` using the same bathroom reference and protagonist identity.
-3. Create the approved normal reflection state for `INT-004`.
-4. Create the controlled faceless reflection state for `INT-005` as a separate still state.
+2. Generate `INT-001` through `INT-003` using the same bathroom reference and protagonist identity.
+3. Create the approved normal reflection state for `INT-003`.
+4. Create the controlled faceless reflection state for `INT-004` as a separate still state.
 5. Generate the remaining approved keyframes in shot-tracker order: bedroom, station, office memory, university/application, doorway, mother-lap, newborn memory, tear, face return and final pullback.
 6. Review the transition between the normal and faceless states in editing before any video generation.
 
@@ -45,8 +45,8 @@ Examples:
 
 ```text
 EKL_OPEN-001_KEYFRAME_v001_candidate.png
-EKL_INT-004_KEYFRAME_v001_approved.png
-EKL_INT-005_KEYFRAME_v001_approved_faceless.png
+EKL_INT-003_KEYFRAME_v001_approved.png
+EKL_INT-004_KEYFRAME_v001_approved_faceless.png
 ```
 
 ## Generation boundary
