@@ -10,13 +10,13 @@ A young Indian man, approximately 20–25, feels his identity, ambitions, relati
 |---|---:|---|---|
 | SCENE_000 | 00:00–00:09.497 | Bedroom / bathroom entrance | “The Unsent Message”: establish emotional avoidance and curiosity before the first lyric. |
 | SCENE_001 | 00:09.497–00:22.448 | Bathroom | Establish identity crisis and controlled faceless reflection. |
-| SCENE_002 | 00:22–00:33 | Bedroom/study | Show lost ambitions and inability to regain control. |
-| SCENE_003 | 00:33–00:52 | Railway station | Show the world moving while he remains emotionally frozen. |
-| SCENE_004 | 00:52–01:03 | Bedroom/study and memory inserts | Show fear of dreaming and accumulated losses. |
-| SCENE_005 | 01:03–01:24 | Home interior / mother’s doorway | First chorus becomes collapse: he stops outside his mother’s room, unable to ask for help. |
-| SCENE_006 | 01:24–01:36 | Mother’s doorway / home interior | He tries and fails to regain control; mother notices and supports him. |
-| SCENE_007 | 01:36–01:49 | Mother-lap room and memory | Final chorus becomes remembrance and connection. |
-| SCENE_008 | 01:49–02:08 | Mother-lap room | Tear, return to present, peaceful eyes, final pullback and fade. |
+| SCENE_002 | 00:22.448–00:33.491 | Bedroom/study | Show lost ambitions and inability to regain control. |
+| SCENE_003 | 00:33.491–00:52.452 | Railway station | Show the world moving while he remains emotionally frozen. |
+| SCENE_004 | 00:52.452–01:03.995 | Bedroom/study and memory inserts | Show fear of dreaming and accumulated losses. |
+| SCENE_005 | 01:03.995–01:24.031 | Home interior / mother’s doorway | First chorus becomes collapse: he stops outside his mother’s room, unable to ask for help. |
+| SCENE_006 | 01:24.031–01:36.450 | Mother’s doorway / home interior | He tries and fails to regain control; mother notices and supports him. |
+| SCENE_007 | 01:36.450–01:49.122 | Mother-lap room and memory | Final chorus becomes remembrance and connection. |
+| SCENE_008 | 01:49.122–02:08.000 | Mother-lap room | Tear, return to present, peaceful eyes, final pullback and fade. |
 
 ## Continuity decisions
 
