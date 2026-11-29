@@ -58,7 +58,7 @@ Avoid exaggerated crying, rage, theatrical gestures, sudden confidence, a victor
 
 - He is the same person in the bathroom, bedroom, station, memory fragments and mother-lap ending.
 - The story is psychological and grounded; his face does not literally disappear.
-- The faceless state begins at `INT-005` and continues for the adult protagonist through all subsequent present-day shots until the mother’s tear touches his face.
+- The faceless state begins at `INT-004` and continues for the adult protagonist through all subsequent present-day shots until the mother’s tear touches his face.
 - The faceless state is achieved through controlled framing, reflection, shadow, compositing or editorial cutting; it must not damage or mutate the head, hood or body.
 - His face returns only after the tear makes contact, through a motivated cinematic transition.
 - The adult protagonist and newborn are not expected to share a literally identical face; the emotional and compositional relationship is the continuity device.
