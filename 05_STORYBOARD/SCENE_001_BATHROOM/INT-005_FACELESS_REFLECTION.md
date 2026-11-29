@@ -1,4 +1,4 @@
-# INT-005 — Faceless Reflection
+# INT-004 — Faceless Reflection
 
 - Time: `00:18.676–00:22.448`
 - Lyric: `एक-एक करके मैं सब कुछ खो रहा हूँ।`
@@ -12,7 +12,7 @@ Use a controlled editorial transition from the approved normal reflection. Optio
 
 ## Still prompt direction
 
-Photorealistic cinematic bathroom composition matching the approved INT-004 layout: the same young man, same charcoal hoodie and hood position, same mirror, basin and lighting, with the reflection’s facial information obscured by controlled shadow or a physical partial obstruction while the head shape, hood, body and clothing remain physically normal. Psychological visual metaphor, grounded realism, no horror, no gore, no melted skin, no black void, no condensation effect, no defocused reflection, 16:9, no text, no logo, no watermark.
+Photorealistic cinematic bathroom composition matching the approved INT-003 layout: the same young man, same charcoal hoodie and hood position, same mirror, basin and lighting, with the reflection’s facial information obscured by controlled shadow or a physical partial obstruction while the head shape, hood, body and clothing remain physically normal. Psychological visual metaphor, grounded realism, no horror, no gore, no melted skin, no black void, no condensation effect, no defocused reflection, 16:9, no text, no logo, no watermark.
 
 ## Animation direction
 
