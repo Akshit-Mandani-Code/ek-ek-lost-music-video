@@ -1,0 +1,2 @@
+shot_id,scene_id,timecode_in,timecode_out,duration,characters,environment,keyframe_status,video_status,edit_status,prompt_version,continuity_notes
+SHOT_001,SCENE_001,,,,,,,,,,

@@ -1,70 +1,79 @@
 # Protagonist Character Bible
 
-## Canonical identity
+## Character identity
 
-A believable 27-year-old Indian man from an urban middle-class family. He is a capable computer engineer whose current emotional state is exhausted, withdrawn and disoriented. He must feel like an ordinary real person, not a fashion model, action hero or generic stock-photo subject.
+- Character ID: `CHAR_001_PROTAGONIST`
+- Age: approximately 20–25 years old
+- Gender: Male
+- Nationality and cultural context: Indian
+- Background: Talented young computer engineer from an urban middle-class family
+- Current emotional state: exhausted, withdrawn, confused and emotionally overwhelmed
+- Performance style: restrained and naturalistic; he should feel like a real young person, not a fashion model, action hero or exaggerated melodramatic character
 
-**Locked appearance**
-- Age: approximately 27.
-- Skin: medium Indian brown tone with natural variation and realistic texture.
-- Face: oval overall shape, naturally proportioned features; avoid an exaggerated jawline or overly sharp cheekbones.
-- Eyes: dark brown, natural size and spacing.
-- Hair: short, black and slightly messy; mostly hidden whenever the hood is up.
-- Facial hair: subtle, light stubble, not a full beard.
-- Build: average, neither muscular nor unusually thin.
-- Height: approximately 5'9" is a loose guide only, not a locked measurement.
-- Overall presentation: understated, believable, slightly tired; no glamour retouching.
+## Physical appearance
 
-Do not invent distinctive scars, tattoos, spectacles, piercings or other identifying features unless later approved. Keep facial proportions, skin tone, eye shape, hairline and stubble stable across all generations.
+- Medium Indian brown skin tone with natural skin texture
+- Oval face with ordinary, naturally proportioned features
+- Dark brown eyes
+- Short, slightly messy black hair
+- Subtle light stubble
+- Average build and understated posture
+- No distinctive scars, tattoos, spectacles, piercings or accessories unless later approved
 
-## Wardrobe — approved
+Before the faceless state, and after the mother’s tear restores the face, the identity must remain consistent across all visible-face shots. Do not beautify, over-symmetrize or give him an exaggerated jawline. His apparent age must remain within the 20–25 range.
 
-One garment throughout the adult present-day story: plain charcoal / washed-black cotton pullover hoodie.
-- Pullover construction; no zipper.
-- No logo, text, print, graphic or conspicuous branding.
-- Relaxed everyday fit, not oversized.
-- Matte cotton/fleece texture with natural folds.
-- Keep hood construction, seams, cuffs, hem and drawstrings consistent. If the generator cannot render drawstrings reliably, omit them consistently rather than changing their design between shots.
-- Hood UP in bathroom, faceless and present-day station scenes.
-- Hood DOWN in the mother-lap ending, naturally gathered behind neck and shoulders. It is the same hoodie, not a different top.
+## Wardrobe
 
-Do not introduce a jacket, second hoodie, shirt-color change or accessories that obscure this continuity.
+The primary garment is one plain charcoal or washed-black cotton pullover hoodie:
 
-## Character-sheet generation brief
+- No zipper
+- No logo, lettering, print or graphics
+- Relaxed but not oversized fit
+- Matte cotton texture
+- Same color, material, seams, cuffs and fit in every scene
 
-Before story-shot generation, create one neutral character sheet from the separate prompt in `06_AI_PROMPTS/CHARACTER_SHEETS/PROTAGONIST_CHARACTER_SHEET.md`. Establish front, three-quarter and profile views and a restrained expression range. Select one coherent design as the session's internal identity reference. This sheet is generated from this text during the recreation session; no external portrait is required.
+### Hood states
 
-## Performance and emotional range
+- Bathroom: hood up, naturally framing and partly concealing the hair
+- Railway station: hood up, reinforcing isolation and anonymity
+- Bedroom/study: hood may remain up or be lowered only if explicitly specified by the shot
+- Mother-lap ending: hood down and naturally gathered behind the neck and shoulders
 
-The character internalizes emotion. His arc is:
-1. Fatigue and confusion.
-2. Shame, disconnection and emotional numbness.
-3. Attempts to regain control that do not work.
-4. Vulnerability and exhaustion in his mother's presence.
-5. Quiet relief and a small willingness to begin again.
+The hood must never become a black void. It must remain recognizable as fabric with believable folds and construction.
 
-Use micro-expressions, lowered gaze, held breath, stillness and small posture changes. Avoid theatrical sobbing, exaggerated grimaces, heroic poses, sudden confidence or a broad triumphant smile.
+## Approved emotional states
 
-## Backstory — visual evidence only
+The character should support these restrained expressions:
 
-- Skilled computer engineer.
-- Won a solo hackathon.
-- Faced several unsuccessful job interviews.
-- Was selected for a job but declined joining because of parents' health issues.
-- Received admission to a top university but could not attend after an education-loan rejection.
-- Experienced a breakup with an office colleague and left a settled job.
+1. Tired and emotionally blank
+2. Confused and unable to focus
+3. Quietly ashamed or regretful
+4. Overwhelmed and close to collapse
+5. Vulnerable while resting with his mother
+6. Calm but not triumphant at the ending
 
-Present these as concise memory fragments and carefully designed inserts. Do not add dialogue, explanatory title cards or extra backstory that changes these facts.
+Avoid exaggerated crying, rage, theatrical gestures, sudden confidence, a victory pose or a large celebratory smile.
 
-## Faceless state
+## Story continuity
 
-Facelessness is a psychological metaphor, not a literal creature or body transformation. Preserve head size, skull shape, hood, body and clothing. Achieve the effect through controlled shadow, reflection, framing, compositing or a clean editorial cut. Never turn the hood into a black hole or create gore, melted skin or a distorted skull.
+- He is the same person in the bathroom, bedroom, station, memory fragments and mother-lap ending.
+- The story is psychological and grounded; his face does not literally disappear.
+- The faceless state begins at `INT-005` and continues for the adult protagonist through all subsequent present-day shots until the mother’s tear touches his face.
+- The faceless state is achieved through controlled framing, reflection, shadow, compositing or editorial cutting; it must not damage or mutate the head, hood or body.
+- His face returns only after the tear makes contact, through a motivated cinematic transition.
+- The adult protagonist and newborn are not expected to share a literally identical face; the emotional and compositional relationship is the continuity device.
+- His final change is internal calm and renewed presence, not a complete resolution of his life problems.
 
-## Continuity checklist
+## Reference-sheet requirements
 
-- Same apparent age, facial proportions, skin tone, eye color, hairline and light stubble.
-- Same average build and understated posture.
-- Same charcoal pullover hoodie, material and fit.
-- Hood state matches the scene.
-- No unapproved accessories or wardrobe changes.
-- Emotion stays restrained and physically believable.
+Before story-shot generation, create and approve one neutral character sheet showing:
+
+- Front-facing head-and-shoulders view
+- Three-quarter view
+- Side profile
+- Waist-up standing view
+- Neutral/tired expression
+- Confused/overwhelmed expression
+- Quietly relieved expression
+
+All views must depict the same 20–25-year-old man with matching facial proportions, skin tone, eyes, hairline, stubble, body proportions and hoodie design.

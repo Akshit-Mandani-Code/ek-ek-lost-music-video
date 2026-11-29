@@ -1,57 +1,60 @@
-# Ek Ek Lost — AI Music Video Reconstruction Blueprint
+# AI Cinematic Music Video Production Setup
 
-A text-only, tool-independent blueprint for recreating the visual music video from scratch. The exact song audio master is supplied separately by the user.
+Reusable production structure for AI-assisted cinematic music videos.
 
-## Start here
+## Core principle
 
-1. **[Next Session Handoff](NEXT_SESSION_HANDOFF.md)** — start image/video production from the next session; no more structural cleanup is needed first.
-2. **[RECREATE THIS VIDEO](RECREATE_THIS_VIDEO.md)** — master instructions for a future AI or filmmaker.
-2. [Project brief](00_PROJECT_OVERVIEW/PROJECT_BRIEF.md) — objective, constraints and reconstruction contract.
-3. [Story synopsis](00_PROJECT_OVERVIEW/STORY_SYNOPSIS.md) — narrative summary.
-4. [Decision log](00_PROJECT_OVERVIEW/DECISION_LOG.md) — approved, provisional and undecided choices.
-5. [Production status](00_PROJECT_OVERVIEW/PRODUCTION_STATUS.md) — current phase and outstanding work.
+Every shot is a controlled production unit. Approved character references, environment references, shot specifications, prompts, and continuity notes should be recorded before generation.
 
-## Canonical creative specifications
+## Workflow
 
-- [Canonical lyrics](01_MUSIC_AND_LYRICS/CANONICAL_LYRICS.md) — exact supplied lyrics and section labels.
-- [Audio section and lyric timings](01_MUSIC_AND_LYRICS/AUDIO_SECTION_TIMINGS.md) — user-created Audacity timing anchors.
-- [Visual style bible](02_VISUAL_DIRECTION/VISUAL_STYLE_BIBLE.md) — cinematic language, palette and visual continuity.
-- [Protagonist character bible](03_CHARACTERS/PROTAGONIST/CHARACTER_BIBLE.md) — canonical written identity.
-- [Hoodie continuity](03_CHARACTERS/PROTAGONIST/HOODIE_CONTINUITY.md) — approved garment and hood states.
-- [Mother character bible](03_CHARACTERS/MOTHER/CHARACTER_BIBLE.md) — canonical written identity and performance.
-- [Locations and props continuity](04_LOCATIONS_AND_PROPS/CONTINUITY_BIBLE.md) — home, bathroom, station and story objects.
-- [Master story structure](05_STORYBOARD/MASTER_STORY_STRUCTURE.md) — approved sequence order and emotional progression.
+1. Break down the music and story into scenes, beats, timestamps, and emotions.
+2. Build character bibles and approve identity references.
+3. Build environment/location bibles and approve visual references.
+4. Create the storyboard and shot list.
+5. Generate and approve keyframes.
+6. Animate approved keyframes into short video clips.
+7. Assemble, synchronize, grade, and render the final video.
 
-## AI generation prompts
+## Folder guide
 
-- [Prompt architecture](06_AI_PROMPTS/PROMPT_ARCHITECTURE.md) — tool-independent generation workflow and continuity rules.
-- [Protagonist character sheet prompt](06_AI_PROMPTS/CHARACTER_SHEETS/PROTAGONIST_CHARACTER_SHEET.md) — establish the adult protagonist from text.
-- [Mother character sheet prompt](06_AI_PROMPTS/CHARACTER_SHEETS/MOTHER_CHARACTER_SHEET.md) — establish the mother from text.
-- [Environment reference prompts](06_AI_PROMPTS/REFERENCE_SHEETS/ENVIRONMENT_REFERENCE_SHEETS.md) — bathroom, bedroom/study, station, mother-lap room and props.
-- [Bathroom water-splash prompt](06_AI_PROMPTS/REFERENCE_STILLS/REF-A_BATHROOM_HOOD_UP.md) — first existing story still prompt.
-- [Shot specification template](06_AI_PROMPTS/SHOT_SPECIFICATION_TEMPLATE.md) — required fields for each individual shot.
+- `00_ADMIN` — project decisions, registries, naming rules, and status tracking.
+- `01_MUSIC` — music files, stems, timing, and timeline data.
+- `02_STORY` — story, scene breakdown, and narrative beats.
+- `03_CHARACTERS` — one folder per recurring character.
+- `04_ENVIRONMENTS` — one folder per recurring location.
+- `05_STORYBOARD` — scenes, boards, and shot planning.
+- `06_KEYFRAMES` — approved still frames for animation.
+- `07_VIDEO_GENERATION` — generated clips, revisions, and metadata.
+- `08_FINAL_EDIT` — editing project files, proxies, and intermediate exports.
+- `09_FINAL_RENDER` — review renders and delivery masters.
+- `10_PROMPTS` — reusable prompt library and shot prompts.
+- `11_REFERENCES` — external references, research, and visual inspiration.
+- `12_ARCHIVE` — superseded or completed material.
 
-## Production and editing
+## Current approved planning documents
 
-- [Shot tracker](07_PRODUCTION/SHOT_TRACKER.md) — master shot index and status.
-- [Edit decision list](08_EDITING/EDIT_DECISION_LIST.md) — definitive record of final timeline and edit decisions.
+- `00_ADMIN/FINAL_CONTINUITY_AUDIT.md` — continuity and cultural-setting audit.
+- `00_ADMIN/TECHNICAL_PIPELINE_AND_MODEL_PLAN.md` — local ComfyUI, model, hardware and reference-conditioning plan.
+- `00_ADMIN/NEXT_STEPS_BEFORE_GENERATION.md` — short preparation checklist before starting ComfyUI.
+- `01_MUSIC/FINAL_AUDIO_TIMELINE.md` — verified lyrics, timestamps, gaps and final cut.
+- `02_STORY/SCENE_BREAKDOWN.md` — approved story progression.
+- `03_CHARACTERS/REFERENCE_PLAN.md` — protagonist and mother reference requirements.
+- `04_ENVIRONMENTS/REFERENCE_PLAN.md` — Mumbai environment reference order and requirements.
+- `05_STORYBOARD/FINAL_APPROVED_SHOT_LIST.md` — locked story-level shot list.
+- `06_AI_PROMPTS/PROMPT_ARCHITECTURE.md` — prompt layers, reference hierarchy and continuity rules.
+- `06_AI_PROMPTS/OPENING_BATHROOM_PROMPTS.md` — model-agnostic prompts for the approved opening and bathroom sequence.
+- `06_AI_PROMPTS/COMPLETE_PROJECT_SHOT_PROMPTS.md` — model-agnostic prompts for every approved shot.
+- `06_KEYFRAMES/KEYFRAME_PRODUCTION_PLAN.md` — still-generation order and approval checklist.
 
-## Reconstruction requirements
+## Recommended defaults
 
-- The **only required input outside this repository** is the exact song audio master, supplied as a file or accessible download link. The audio is not stored here.
-- **No external visual input is required.** A future AI must create its own character sheets, location references and prop references from the written specifications here.
-- Do not require this conversation, CH3, existing photographs, generated images, video clips, platform galleries or an external media archive.
-- AI outputs are stochastic. Aim to preserve story, character/environment design, shot progression, emotional intent, timing and edit logic—not pixel-identical results.
+- Generate short clips and assemble them in the edit.
+- Prefer image-to-video from approved keyframes for identity and continuity.
+- Track character IDs, environment IDs, shot IDs, and prompt versions.
+- Keep source assets separate from approved assets and final renders.
+- Treat the setup as a template; create each actual music video as a separate project folder beside this setup.
 
-## Repository rules
+## Suggested tools
 
-- Text and source instructions only. Never commit images, video, audio, rendered frames, thumbnails or project binaries.
-- Current-production images may be optional aids, but no canonical prompt may depend on them.
-- Preserve approved decisions; clearly label provisional and undecided details.
-- Keep master prompts model-agnostic. Put tool-specific adaptations in separate files.
-- Treat Audacity markers as timing anchors and verify synchronization against the supplied audio.
-- Record generated media locally; GitHub stores the reusable written blueprint only.
-
-## Current phase
-
-Pre-production documentation is prepared for the first visual-reference generation stage. No generated images or videos have yet been approved. The next step is to generate character and environment references, then develop and produce individual shots.
+ComfyUI as the workflow hub; FLUX or SDXL for images; reference/pose controls such as IP-Adapter, PuLID, InstantID, or ControlNet where appropriate; Wan-class video models for short image-to-video clips; DaVinci Resolve for editing, synchronization, grading, and finishing.

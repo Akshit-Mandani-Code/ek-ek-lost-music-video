@@ -1,0 +1,5 @@
+asset_id,asset_type,name,status,version,file_or_folder,notes
+CHAR_001,character,,,v001,,
+ENV_001,environment,,,v001,,
+PROP_001,prop,,,v001,,
+MUSIC_001,music,,,v001,,

@@ -1,0 +1,40 @@
+# Generated media and local production files
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.exr
+*.tif
+*.tiff
+
+# ComfyUI and editor output
+output/
+outputs/
+input/
+temp/
+cache/
+*.drp
+*.dra
+*.setting
+*.autosave
+
+# Local model and environment files
+models/
+checkpoints/
+venv/
+.venv/
+__pycache__/
+*.safetensors
+*.ckpt
+*.pth
+*.bin

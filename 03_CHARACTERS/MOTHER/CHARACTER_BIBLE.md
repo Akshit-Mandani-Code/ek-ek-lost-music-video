@@ -1,51 +1,98 @@
 # Mother Character Bible
 
-## Canonical identity
+## Character identity
 
-An Indian mother from an urban middle-class family, approximately 53–58 years old. She is emotionally strong and quietly suffering; she hides her own pain to remain a source of strength for her son. She must feel like a believable person, never a melodramatic screen stereotype or fashion model.
+- Character ID: `CHAR_002_MOTHER`
+- Present-day age: approximately 53–58 years old
+- Gender: Female
+- Nationality and cultural context: Indian
+- Background: Mother from an urban middle-class family
+- Personality: emotionally strong, quietly suffering, observant and protective
+- Performance style: restrained and believable; never a melodramatic stereotype
 
-## Appearance
+She notices her son’s suffering without demanding an explanation. Her strength is communicated through stillness, patience, eye contact, small gestures and physical presence.
 
-- Age: approximately 53–58 in the present-day story.
-- Natural Indian facial features and realistic skin texture, with subtle, age-appropriate lines.
-- Warm, observant eyes; emotion is carried primarily through the eyes and small changes in expression.
-- Hair neatly tied back in the present-day sequence.
-- Understated, practical grooming; no heavy glamour makeup, ornate styling or bridal look.
-- Natural, average build and believable posture.
-- Do not invent prominent scars, tattoos, spectacles or distinctive jewellery unless later approved.
+## Physical appearance
 
-Preserve a recognizable facial identity between present-day and newborn-memory scenes. The memory is earlier in her life, so allow only plausible age reduction and a modestly different hairstyle. Do not turn her into a different person.
+- Believable Indian woman in her mid-to-late 50s
+- Natural facial lines and realistic skin texture
+- Warm, observant eyes
+- Practical tied-back hair
+- Ordinary, dignified appearance rather than fashion-model styling
+- Recognizable facial structure across present-day and memory scenes
 
-## Wardrobe
+Do not make her excessively glamorous, heavily made-up or visually much older than the approved age range.
 
-**Present day — approved:** simple elegant cotton saree, muted natural color, understated jewellery, hair tied back. Avoid ornate bridal styling, heavy embroidery or conspicuous luxury.
+## Present-day wardrobe
 
-**Newborn memory — approved direction:** simple traditional clothing suitable to the earlier period, with a subtly different, era-appropriate hairstyle. Exact saree color and jewellery are not yet locked; keep them simple and visually related to the present-day character.
+- Simple, elegant cotton saree
+- Understated jewellery
+- Practical blouse and modest styling
+- Muted, natural colors that belong to the same middle-class home environment
+- No distracting patterns, logos or highly fashionable styling
 
-## Character-sheet generation brief
+The wardrobe should communicate familiarity, dignity and everyday domestic life.
 
-Before story-shot generation, create one neutral mother character sheet from `06_AI_PROMPTS/CHARACTER_SHEETS/MOTHER_CHARACTER_SHEET.md`. Establish front, three-quarter and profile views and restrained expressions. The same generated design should be used internally for present and memory variations. No external mother photograph is required.
+## Younger memory version
 
-## Personality and performance
+For the newborn-memory sequence, create a subtly younger version of the same woman:
 
-Strong but silently suffering. She has noticed her son's struggle but does not force a conversation or perform exaggerated consolation. Use small gestures, attentive eyes, pauses and gentle touch. Avoid melodramatic crying, dramatic hand gestures or a big staged smile.
+- Preserve recognizable facial structure, eyes and overall identity
+- Reduce age naturally rather than changing her into a different character
+- Use a modestly different earlier hairstyle
+- Use simple traditional clothing appropriate to the earlier period
+- Keep the styling realistic and understated
 
-## Final sequence — locked performance
+The memory must feel like an actual remembered family moment, not a dream, hallucination or supernatural vision.
 
-1. Adult son rests with his head in her lap.
-2. Mother looks at him with quiet tenderness and closes her eyes.
-3. Cut to an actual memory of her holding him as a newborn in the same lap.
-4. In the memory, her lips move silently as if giving a blessing; there is no audible dialogue.
-5. Return to the present. Her eyes remain closed.
-6. One natural tear falls onto the adult son's exposed hairline/scalp, not onto the hoodie.
-7. Her movement remains minimal and physically believable.
+## Performance requirements
 
-The tear is not magical: no glow, sparkle, supernatural trail or visual effect. The emotion comes from the match between the remembered newborn and the adult son resting in the same lap.
+The mother must communicate:
 
-## Continuity checklist
+1. Quiet concern when she notices her son
+2. Tender affection without exaggerated crying
+3. Recognition of his emotional exhaustion
+4. A calm willingness to support him
+5. Remembered joy when seeing him as a newborn
+6. Silent blessing through her expression and subtle lip movement
+7. Controlled emotion when one tear falls
 
-- Same recognizable facial identity in present and memory.
-- Present-day age remains approximately 53–58.
-- Present hair tied back; memory hairstyle subtly earlier.
-- Present saree understated cotton; memory clothing simple and traditional.
-- Restrained performance and natural skin texture.
+She should not give a long speech, perform large gestures or suddenly become celebratory.
+
+## Mother-lap sequence
+
+The present-day sequence should follow this order:
+
+1. She notices the son struggling.
+2. She approaches quietly.
+3. He rests his head in her lap.
+4. She looks at him with tenderness and closes her eyes.
+5. The film cuts or match-cuts to her holding him as a newborn in the same emotional and compositional relationship.
+6. Her lips move in a silent blessing.
+7. The film returns to the present.
+8. One physically realistic tear falls onto the son’s exposed hairline or hair.
+
+The tear must have no glow, sparkle, supernatural trail or visual effect.
+
+## Continuity rules
+
+- The same mother identity must be maintained in every present-day shot.
+- The younger memory version must remain recognizably the same woman.
+- Her saree, hair, jewellery and makeup must remain consistent within each story period.
+- The mother-lap room and seat must remain consistent between the adult present and newborn memory, with only a plausible earlier-period variation.
+- The newborn memory must be warm and intimate but still photorealistic.
+- Her emotional support helps the protagonist reconnect with himself; it does not magically solve his external problems.
+
+## Reference-sheet requirements
+
+Before story-shot generation, create and approve one neutral mother character sheet showing:
+
+- Front-facing portrait
+- Three-quarter portrait
+- Side profile
+- Waist-up standing view
+- Quiet concern
+- Tender affection
+- Remembered joy
+
+All views must depict the same woman with matching facial proportions, eyes, skin tone, hair and present-day wardrobe.

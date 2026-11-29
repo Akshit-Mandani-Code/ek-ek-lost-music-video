@@ -9,14 +9,14 @@ The EDL is the definitive written record of the final edit. It is intentionally 
 - Frame rate: NOT DECIDED — choose before creating the final timeline and keep it consistent.
 - Pixel aspect: square pixels (expected; confirm in project setup).
 - Audio source: exact approved song master, supplied separately; record filename/version in local edit notes.
-- Final duration: NOT DECIDED — review the complete audio, including the material after 109.121698 seconds, before setting the final out-point.
+- Final duration: LOCKED at 02:08.000; short fade begins approximately at 02:06.500.
 - Color management / LUT: NOT DECIDED — favor a restrained, consistent naturalistic grade.
 
 ## Timeline record
 
 | Edit order | Shot ID | Timeline in | Timeline out | Source asset / filename | Source in | Source out | Speed | Transition | Grade / effects | Notes |
 |---:|---|---:|---:|---|---:|---:|---:|---|---|---|
-| 1 | INT-001 | TBD | TBD | TBD | TBD | TBD | 100% | TBD | TBD | Opening bathroom sequence; do not infer final duration from the intro marker alone |
+| 1 | OPEN-001–END-005 | 00:00 | 02:08.000 | Approved keyframes and generated clips | TBD | TBD | 100% | Cuts/match cuts as specified in shot prompts | Restrained naturalistic grade | Detailed source ranges are recorded after generation |
 
 ## Edit principles
 
