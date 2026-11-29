@@ -107,7 +107,7 @@ Photorealistic cinematic over-shoulder view entering the same modest Mumbai apar
 ### Animation prompt
 
 ```text
-The protagonist takes one slow step into the bathroom and stops at the basin. Use a subtle camera settle, then hold. Preserve the normal face, reflection, hood position and bathroom layout. No faceless effect before INT-005.
+The protagonist takes one slow step into the bathroom and stops at the basin. Use a subtle camera settle, then hold. Preserve the normal face, reflection, hood position and bathroom layout. No faceless effect before INT-004.
 ```
 
 ## INT-001 — Mirror Recognition
@@ -130,7 +130,7 @@ Intimate medium shot of the same 20–25-year-old Indian man already standing at
 Almost locked camera with a very subtle push-in. His eyes make a small searching movement across his reflection, followed by one slow breath. Keep the physical face and reflection synchronized.
 ```
 
-## INT-003 — Confusion Registers
+## INT-002 — Confusion Registers
 
 - Time: `00:12.608–00:14.998`
 - Lyric: `हर छोटी बात पर कंफ्यूज हो रहा हूँ,`
@@ -150,7 +150,7 @@ Tight cinematic close-up of the same young Indian man in the same Mumbai bathroo
 Show only a small eye movement, slight head tilt and one restrained breath. Keep identity, age, hairstyle, hoodie and mirror geometry unchanged.
 ```
 
-## INT-004 — Water Splash
+## INT-003 — Water Splash
 
 - Time: `00:14.998–00:18.676`
 - Lyric: `जिंदगी में खुद को इतना कमजोर देखकर और दुखी हो रहा हूँ,`
@@ -170,18 +170,18 @@ Photorealistic medium shot of the same 20–25-year-old Indian man at the bathro
 One simple action: both hands move toward the face and water falls under gravity. Add one tired breath and minimal shoulder movement. Keep camera almost locked and preserve identity, hoodie, hood and bathroom layout.
 ```
 
-## INT-005 — Faceless Reflection State
+## INT-004 — Faceless Reflection State
 
 - Time: `00:18.676–00:22.448`
 - Lyric: `एक-एक करके मैं सब कुछ खो रहा हूँ।`
-- References: approved INT-004 still plus `ENV_001`
+- References: approved INT-003 still plus `ENV_001`
 - Start state: Normal reflection after water splash.
 - End state: Reflection’s facial information is obscured; head, hood and body remain normal.
 
 ### Still prompt
 
 ```text
-Matching photorealistic cinematic bathroom composition from the approved INT-004 layout: the same young man, same charcoal hoodie and hood position, same mirror, basin and lighting, with the reflection’s facial information obscured by controlled shadow or a physical partial obstruction while the head shape, hood, body and clothing remain physically normal, grounded psychological metaphor, no horror, cinematic 16:9.
+Matching photorealistic cinematic bathroom composition from the approved INT-003 layout: the same young man, same charcoal hoodie and hood position, same mirror, basin and lighting, with the reflection’s facial information obscured by controlled shadow or a physical partial obstruction while the head shape, hood, body and clothing remain physically normal, grounded psychological metaphor, no horror, cinematic 16:9.
 ```
 
 ### Animation/editing prompt
