@@ -35,7 +35,7 @@
 ## Story and timing audit
 
 - Verified lyrics and lyric-start timestamps are authoritative.
-- All approved shots are marked `Approved` in the shot tracker.
+- Story-level shot concepts are approved in the shot tracker; `Approved` does not mean that stills or video clips have been generated.
 - Instrumental gaps are assigned visual functions.
 - Final audio out-point is locked at `02:08.000`.
 - Fade begins approximately `02:06.500`.
