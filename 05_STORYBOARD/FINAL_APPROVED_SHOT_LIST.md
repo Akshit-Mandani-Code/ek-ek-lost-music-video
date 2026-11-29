@@ -10,9 +10,9 @@ All shots below are approved at the story-concept level. Model-agnostic generati
 | OPEN-004 | 00:06–00:08 | Bedroom/hallway | Protagonist crosses toward bathroom. |
 | OPEN-005 | 00:08–00:09.497 | Bathroom entrance | He stops at the mirror before the first lyric. |
 | INT-001 | 00:09.497–00:12.608 | Bathroom | Mirror recognition. |
-| INT-003 | 00:12.608–00:14.998 | Bathroom | Confusion registers. |
-| INT-004 | 00:14.998–00:18.676 | Bathroom | Water splash and exhaustion. |
-| INT-005 | 00:18.676–00:22.448 | Bathroom | Faceless reflection begins; adult faceless state starts. |
+| INT-002 | 00:12.608–00:14.998 | Bathroom | Confusion registers. |
+| INT-003 | 00:14.998–00:18.676 | Bathroom | Water splash and exhaustion. |
+| INT-004 | 00:18.676–00:22.448 | Bathroom | Faceless reflection begins; adult faceless state starts. |
 | BED-001 | 00:22.448–00:29.737 | Bedroom/study | Abandoned departure and lost opportunities. |
 | BED-002 | 00:29.737–00:33.491 | Bedroom/study | Tries to organize life but loses focus. |
 | STA-001 | 00:33.491–00:39.983 | Mumbai railway foot-overbridge/concourse | Faceless protagonist remains still while the crowd moves. |
@@ -32,6 +32,6 @@ All shots below are approved at the story-concept level. Model-agnostic generati
 ## Global shot rules
 
 - Mumbai setting must remain visible through believable architecture, light, materials and restrained details.
-- Adult protagonist remains faceless after `INT-005` until tear contact.
+- Adult protagonist remains faceless after `INT-004` until tear contact.
 - Newborn memory is realistic and not supernatural.
 - No new shot, prop or location is added without a continuity update.
