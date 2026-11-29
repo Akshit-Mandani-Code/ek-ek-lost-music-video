@@ -28,7 +28,7 @@ Every shot is a controlled production unit. Approved character references, envir
 - `07_VIDEO_GENERATION` — generated clips, revisions, and metadata.
 - `08_FINAL_EDIT` — editing project files, proxies, and intermediate exports.
 - `09_FINAL_RENDER` — review renders and delivery masters.
-- `10_PROMPTS` — reusable prompt library and shot prompts.
+- `10_PROMPTS` — reusable prompt library, templates and prompt techniques (project-specific shot prompts live in `06_AI_PROMPTS`).
 - `11_REFERENCES` — external references, research, and visual inspiration.
 - `12_ARCHIVE` — superseded or completed material.
 
