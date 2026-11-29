@@ -164,7 +164,7 @@ No face drift, no age change, no wardrobe change, no extra fingers, no malformed
 ## CHR1-002 — Outside Her Door
 
 - Time: `01:09.480–01:24.031`
-- Lyrics: `जिंदगी में खुद को настолько कमजोर देखकर और दुखी हो रहा हूँ,` / `एक-एक करके मैं सब कुछ खो रहा हूँ।`
+- Lyrics: `जिंदगी में खुद को इतना कमजोर देखकर और दुखी हो रहा हूँ,` / `एक-एक करके मैं सब कुछ खो रहा हूँ।`
 - References: `CHAR_001`, `ENV_006`
 - Still: Faceless protagonist stops outside his mother’s slightly open bedroom door; warm light falls across his hood and hallway floor.
 - Animation: He places one hand on the doorframe, cannot enter, lowers himself to the floor; mother’s shadow passes through the warm light.
