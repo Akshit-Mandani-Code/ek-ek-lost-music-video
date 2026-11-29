@@ -32,7 +32,7 @@ State suffixes such as `CHAR_001_FACELESS` describe the approved visual state of
 
 ## Faceless-state rule
 
-The protagonist’s face is visible before `INT-005`, becomes faceless at `INT-005`, and remains faceless in all later adult present-day shots until the mother’s tear touches him. The face returns only after tear contact. Never request a video-model face morph.
+The protagonist’s face is visible before `INT-004`, becomes faceless at `INT-004`, and remains faceless in all later adult present-day shots until the mother’s tear touches him. The face returns only after tear contact. Never request a video-model face morph.
 
 ## Prompt record fields
 
