@@ -18,7 +18,7 @@ No face drift, no age change, no wardrobe change, no extra fingers, no malformed
 
 - Protagonist: `CHAR_001_PROTAGONIST`, Indian man, approximately 20–25, same charcoal pullover hoodie. `CHAR_001_FACELESS` means the same character in the approved faceless visual state, not a separate identity.
 - Mother: `CHAR_002_MOTHER`, Indian Hindu Mumbai mother, approximately 53–58, cotton saree and understated jewellery.
-- The adult protagonist becomes faceless at `INT-005` and remains faceless until the mother’s tear touches him.
+- The adult protagonist becomes faceless at `INT-004` and remains faceless until the mother’s tear touches him.
 - The newborn memory is realistic and uses the same emotional lap composition.
 - Use the approved environment reference for every location.
 - Use one primary movement per video clip.
@@ -70,9 +70,9 @@ No face drift, no age change, no wardrobe change, no extra fingers, no malformed
 - References: `CHAR_001`, `ENV_001`
 - Still: Intimate medium shot of protagonist looking directly into his believable mirror reflection, hood up, tired eyes, cool-neutral light, correct mirror alignment.
 - Animation: Very subtle push-in, searching eye movement and one slow breath.
-- Continuity: Normal face remains visible before INT-005.
+- Continuity: Normal face remains visible before INT-004.
 
-## INT-003 — Confusion Registers
+## INT-002 — Confusion Registers
 
 - Time: `00:12.608–00:14.998`
 - Lyric: `हर छोटी बात पर कंफ्यूज हो रहा हूँ,`
@@ -81,20 +81,20 @@ No face drift, no age change, no wardrobe change, no extra fingers, no malformed
 - Animation: Small eye movement and slight head tilt only.
 - Continuity: No faceless state yet.
 
-## INT-004 — Water Splash
+## INT-003 — Water Splash
 
 - Time: `00:14.998–00:18.676`
 - Lyric: `जिंदगी में खुद को इतना कमजोर देखकर और दुखी हो रहा हूँ,`
 - References: `CHAR_001`, `ENV_001`
 - Still: Medium shot of protagonist lifting water toward his face at the basin, hood up, physically plausible droplets, fixed mirror and basin.
 - Animation: Hands move toward face, water falls under gravity, one tired breath.
-- Continuity: Normal reflection is the source state for INT-005.
+- Continuity: Normal reflection is the source state for INT-004.
 
-## INT-005 — Faceless Reflection
+## INT-004 — Faceless Reflection
 
 - Time: `00:18.676–00:22.448`
 - Lyric: `एक-एक करके मैं सब कुछ खो रहा हूँ।`
-- References: approved INT-004 still and `ENV_001`
+- References: approved INT-003 still and `ENV_001`
 - Still: Matching bathroom composition with facial information obscured by controlled shadow or physical partial obstruction; head, hood, body and clothing remain normal.
 - Animation/edit: Prefer an editorial transition between normal and faceless stills; never request a face morph.
 - Continuity: Faceless state remains active for all later adult present-day shots until tear contact.
@@ -221,7 +221,7 @@ No face drift, no age change, no wardrobe change, no extra fingers, no malformed
 - References: approved END-003 still, `CHAR_001`
 - Still: Matching present-day composition immediately after tear contact, protagonist’s normal 20–25-year-old face restored naturally, same hoodie, sofa, mother and lighting.
 - Animation/edit: Use a motivated editorial transition after tear contact; face returns gently, with no flash, morph or magical effect.
-- Continuity: This is the first normal adult face after INT-005.
+- Continuity: This is the first normal adult face after INT-004.
 
 ## END-005 — Quiet Renewal
 
