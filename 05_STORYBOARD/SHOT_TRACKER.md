@@ -1,6 +1,6 @@
 # Ek Ek Lost — Initial Shot Tracker
 
-Status values: Planned, Prompt Ready, Still Review, Approved concept (story plan only), Approved (shot plan locked), Animated, Edit Locked. No stills or video clips are implied by either approval label..
+Status values: Planned, Prompt Ready, Still Review, Approved concept (story plan only), Approved (shot plan locked), Animated, Edit Locked. Neither approval label means that stills or video clips have been generated.
 
 | Shot ID | Scene | Time | Story purpose | Status |
 |---|---|---|---|---|
