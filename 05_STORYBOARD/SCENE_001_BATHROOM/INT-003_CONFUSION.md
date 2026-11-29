@@ -1,4 +1,4 @@
-# INT-003 — Confusion Registers
+# INT-002 — Confusion Registers
 
 - Time: `00:12.608–00:14.998`
 - Lyric: `हर छोटी बात पर कंफ्यूज हो रहा हूँ,`
