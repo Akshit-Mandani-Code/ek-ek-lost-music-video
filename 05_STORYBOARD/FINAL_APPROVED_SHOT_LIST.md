@@ -1,6 +1,6 @@
 # Final Approved Shot List
 
-All shots below are approved at the story-concept level. Model-agnostic generation prompts are documented separately in `06_AI_PROMPTS/COMPLETE_PROJECT_SHOT_PROMPTS.md`.
+All shots below are approved at the story-concept level. Generation-ready image prompts are intentionally kept outside this repository; this file is the canonical visual plan.
 
 | ID | Time | Location | Approved visual |
 |---|---|---|---|

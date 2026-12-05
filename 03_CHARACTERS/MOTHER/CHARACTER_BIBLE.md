@@ -3,6 +3,7 @@
 ## Character identity
 
 - Character ID: `CHAR_002_MOTHER`
+- Memory-state reference ID: `CHAR_002_YOUNGER`
 - Present-day age: approximately 53–58 years old
 - Gender: Female
 - Nationality and cultural context: Indian

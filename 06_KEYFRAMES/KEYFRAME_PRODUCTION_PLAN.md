@@ -55,4 +55,4 @@ The keyframe stage creates still images only. Image-to-video generation begins o
 
 ## Complete-project keyframe coverage
 
-The complete prompt pack defines keyframes for every approved shot from `OPEN-001` through `END-005`. Each keyframe must be generated from the approved character and environment references, reviewed against the continuity audit, and marked approved before animation.
+Each approved shot from `OPEN-001` through `END-005` requires a keyframe generated from the approved character and environment references, reviewed against the continuity audit, and marked approved before animation. Generation-ready prompts are intentionally maintained outside this repository.

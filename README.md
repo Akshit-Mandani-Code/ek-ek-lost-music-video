@@ -28,7 +28,7 @@ Every shot is a controlled production unit. Approved character references, envir
 - `07_VIDEO_GENERATION` — generated clips, revisions, and metadata.
 - `08_FINAL_EDIT` — editing project files, proxies, and intermediate exports.
 - `09_FINAL_RENDER` — review renders and delivery masters.
-- `10_PROMPTS` — reusable prompt library, templates and prompt techniques (project-specific shot prompts live in `06_AI_PROMPTS`).
+- `10_PROMPTS` — reserved for future prompt architecture and reusable techniques; generation-ready prompts are kept outside this repository.
 - `11_REFERENCES` — external references, research, and visual inspiration.
 - `12_ARCHIVE` — superseded or completed material.
 
@@ -43,9 +43,9 @@ Every shot is a controlled production unit. Approved character references, envir
 - `04_ENVIRONMENTS/REFERENCE_PLAN.md` — Mumbai environment reference order and requirements.
 - `05_STORYBOARD/FINAL_APPROVED_SHOT_LIST.md` — locked story-level shot list.
 - `06_AI_PROMPTS/PROMPT_ARCHITECTURE.md` — prompt layers, reference hierarchy and continuity rules.
-- `06_AI_PROMPTS/OPENING_BATHROOM_PROMPTS.md` — model-agnostic prompts for the approved opening and bathroom sequence.
-- `06_AI_PROMPTS/COMPLETE_PROJECT_SHOT_PROMPTS.md` — model-agnostic prompts for every approved shot.
 - `06_KEYFRAMES/KEYFRAME_PRODUCTION_PLAN.md` — still-generation order and approval checklist.
+
+Generation-ready image, character-reference, environment-reference and keyframe prompt files are intentionally excluded. The approved creative ideas remain in the story, character, environment, storyboard and continuity documents.
 
 ## Recommended defaults
 

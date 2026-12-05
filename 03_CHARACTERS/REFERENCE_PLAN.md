@@ -36,7 +36,7 @@ Present-day styling: simple cotton saree, tied-back hair and understated jewelle
 
 Hindu identity should appear through believable family life, home customs and personal context only when story-relevant. Do not add temple imagery, religious marks, idols or ritual actions as visual shorthand unless specifically approved later.
 
-## CHAR_003 — Office Colleague
+## CHAR_003_OFFICE_COLLEAGUE — Office Colleague
 
 This is a secondary memory character, not a principal recurring character. Establish only enough identity for the breakup memory to remain coherent:
 
